@@ -22,7 +22,7 @@
     "eslint": "eslint --ext .ts ."
   },
   "dependencies": {
-    "lodash": "^4.17.15",
+    "lodash": "^4.18.1",
     "requireindex": "^1.2.0"
   },
   "devDependencies": {
@@ -32,10 +32,10 @@
     "@types/mocha": "^5.2.7",
     "@types/node": "^12.11.1",
     "@types/requireindex": "^1.2.0",
-    "@typescript-eslint/eslint-plugin": "^2.4.0",
-    "@typescript-eslint/parser": "^2.4.0",
-    "eslint": "^6.5.1",
-    "mocha": "^6.2.2",
+    "@typescript-eslint/eslint-plugin": "^8.58.1",
+    "@typescript-eslint/parser": "^8.58.1",
+    "eslint": "^10.2.0",
+    "mocha": "^6.2.3",
     "ts-node": "^8.5.0",
     "typescript": "^3.6.4"
   },
